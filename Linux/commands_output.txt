@@ -1,0 +1,119 @@
+]633;E;{ echo "=== ls -la ~ ==="\x3b ls -la ~\x3b echo ""\x3b echo "=== ps aux | head -10 ==="\x3b ps aux | head -10\x3b echo ""\x3b echo "=== df -h ==="\x3b df -h\x3b echo ""\x3b echo "=== free -h / vm_stat (macOS memory usage) ==="\x3b vm_stat\x3b } > Linux/commands_output.txt && git add Linux/ && git commit -m "docs: add system profile and Linux command outputs" && git push;be303236-a482-4e7e-b645-d98732814156]633;C=== ls -la ~ ===
+total 480
+drwxr-x---+  66 meghadafoutigmail.com  staff   2112 Dec  6 23:45 .
+drwxr-xr-x    5 root                   admin    160 Aug 27  2025 ..
+-r--------    1 meghadafoutigmail.com  staff      7 Aug 27  2025 .CFUserTextEncoding
+-rw-r--r--@   1 meghadafoutigmail.com  staff  14340 Dec  5 10:57 .DS_Store
+drwx------+  10 meghadafoutigmail.com  staff    320 Dec  4 22:57 .Trash
+-rw-------@   1 meghadafoutigmail.com  staff   1540 Dec  5 16:10 .bash_history
+drwx------@   5 meghadafoutigmail.com  staff    160 Nov 16 16:50 .copilot
+-rw-r--r--@   1 meghadafoutigmail.com  staff     86 Nov 18 16:02 .gitconfig
+drwxr-xr-x    3 meghadafoutigmail.com  staff     96 Dec  3 15:57 .idlerc
+-rw-------@   1 meghadafoutigmail.com  staff     20 Nov 18 16:02 .lesshst
+drwxr-xr-x@   3 meghadafoutigmail.com  staff     96 Dec  3 23:18 .matplotlib
+-rw-------@   1 meghadafoutigmail.com  staff    322 Nov 26 11:44 .python_history
+drwxr-xr-x@   6 meghadafoutigmail.com  staff    192 Nov 16 16:50 .vscode
+drwxr-xr-x@   3 meghadafoutigmail.com  staff     96 May  2  2026 .vscode-shared
+-rw-r--r--    1 meghadafoutigmail.com  staff    166 May  1  2026 .zprofile
+-rw-------@   1 meghadafoutigmail.com  staff  87977 Dec  6 23:36 .zsh_history
+drwx------    5 meghadafoutigmail.com  staff    160 Nov 30 09:35 .zsh_sessions
+drwx------@   5 meghadafoutigmail.com  staff    160 Jan 16  2026 Applications
+drwx------@   9 meghadafoutigmail.com  staff    288 Dec  5 11:30 Desktop
+drwxr-xr-x@   9 meghadafoutigmail.com  staff    288 Dec  6 23:45 DeveloperPortfolio
+drwx------@   5 meghadafoutigmail.com  staff    160 Oct 23 21:41 Documents
+drwx------+ 485 meghadafoutigmail.com  staff  15520 Dec  5 10:57 Downloads
+drwxr-xr-x    4 meghadafoutigmail.com  staff    128 Sep 13 11:35 Harry_100day_challange
+drwx------@  90 meghadafoutigmail.com  staff   2880 Aug 31  2025 Library
+drwx------    4 meghadafoutigmail.com  staff    128 Aug 27  2025 Movies
+drwx------+   4 meghadafoutigmail.com  staff    128 Aug 28  2025 Music
+drwx------+   8 meghadafoutigmail.com  staff    256 Oct 19 23:37 Pictures
+drwxr-xr-x+   4 meghadafoutigmail.com  staff    128 Aug 27  2025 Public
+-rw-r--r--@   1 meghadafoutigmail.com  staff   1033 Nov 28 19:57 README.md
+drwxr-xr-x    3 meghadafoutigmail.com  staff     96 Jul 24 08:58 bhaskar bhai
+drwxr-xr-x    7 meghadafoutigmail.com  staff    224 Dec  4 01:48 capstone_python
+drwxr-xr-x    5 meghadafoutigmail.com  staff    160 Jul 28 08:14 chapter 10 practise set
+-rw-r--r--@   1 meghadafoutigmail.com  staff      0 May 20  2026 chapter 3
+-rw-r--r--@   1 meghadafoutigmail.com  staff      0 May 13  2026 chapter-2
+drwxr-xr-x    4 meghadafoutigmail.com  staff    128 Aug 23 12:34 chapter1
+drwxr-xr-x    4 meghadafoutigmail.com  staff    128 Jul 21 08:16 chapter10
+-rw-r--r--@   1 meghadafoutigmail.com  staff      0 May 20  2026 chapter2
+drwxr-xr-x   10 meghadafoutigmail.com  staff    320 Aug 28 19:15 chapter5 practse sheet
+drwxr-xr-x    8 meghadafoutigmail.com  staff    256 Jul  3 07:57 chapter6
+drwxr-xr-x    9 meghadafoutigmail.com  staff    288 Jul  7 08:23 chapter7
+drwxr-xr-x    6 meghadafoutigmail.com  staff    192 Jul  9 09:20 chapter8
+drwxr-xr-x    5 meghadafoutigmail.com  staff    160 Jul 10 09:06 chapter8practise sheet
+drwxr-xr-x    9 meghadafoutigmail.com  staff    288 Jul 12 09:40 chapter9
+drwxr-xr-x    3 meghadafoutigmail.com  staff     96 Jul 30 07:28 chapter_11
+drwxr-xr-x    9 meghadafoutigmail.com  staff    288 Aug 21 11:17 chapter_2
+drwxr-xr-x    5 meghadafoutigmail.com  staff    160 Jul 26 07:59 chapter_3
+drwxr-xr-x    7 meghadafoutigmail.com  staff    224 Jul 27 08:58 chapter_4
+drwxr-xr-x    2 meghadafoutigmail.com  staff     64 Jul  6 12:44 chapter_7.py
+drwxr-xr-x   23 meghadafoutigmail.com  staff    736 Nov 16 17:24 chapter_9practise set
+drwxr-xr-x    2 meghadafoutigmail.com  staff     64 Jul  6 12:43 chater
+drwxr-xr-x   11 meghadafoutigmail.com  staff    352 Dec  3 16:48 class_object
+drwxr-xr-x   17 meghadafoutigmail.com  staff    544 Dec  5 17:01 classwork
+drwxr-xr-x@   3 meghadafoutigmail.com  staff     96 Nov 18 16:06 cse103_lab
+drwxr-xr-x@  10 meghadafoutigmail.com  staff    320 Dec  4 23:33 developer-portfolio
+drwxr-xr-x   11 meghadafoutigmail.com  staff    352 Nov  3 22:44 extra practise question
+drwxr-xr-x    3 meghadafoutigmail.com  staff     96 Aug 28 19:55 github
+-rw-r--r--@   1 meghadafoutigmail.com  staff    213 Nov 18 11:54 index1.html
+drwxr-xr-x    4 meghadafoutigmail.com  staff    128 Nov 16 16:58 lab.py
+drwxr-xr-x    3 meghadafoutigmail.com  staff     96 Nov 18 15:40 lab_3
+-rwxr-xr-x@   1 meghadafoutigmail.com  staff  33432 Oct 30 09:46 programme
+-rw-r--r--@   1 meghadafoutigmail.com  staff     79 Oct 30 09:46 programme.c
+drwxr-xr-x    4 meghadafoutigmail.com  staff    128 Sep 29 19:36 pyhton_homework
+drwxr-xr-x    3 meghadafoutigmail.com  staff     96 Nov 30 10:08 smart_attendence_tracker
+drwxr-xr-x    5 meghadafoutigmail.com  staff    160 Aug 25 09:55 tut1,2,3.cpp
+-rw-r--r--@   1 meghadafoutigmail.com  staff     18 May 13  2026 variable.py
+drwxr-xr-x   13 meghadafoutigmail.com  staff    416 Nov 18 11:55 web devlpoment
+
+=== ps aux | head -10 ===
+USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
+meghadafoutigmail.com 48828  91.8  0.5 426960320  46000   ??  U    11:47PM   0:02.02 /usr/libexec/siriknowledged
+_windowserver      155  20.5  1.3 414022624 109872   ??  Ss   Mon09AM 625:41.02 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
+root                 1   9.7  0.2 426853824  13760   ??  Ss   Mon09AM  41:59.21 /sbin/launchd
+meghadafoutigmail.com   584   7.2  0.8 461190880  64512   ??  S    Mon09AM  23:56.32 /Applications/Visual Studio Code.app/Contents/Frameworks/Code Helper.app/Contents/MacOS/Code Helper --type=gpu-process --user-data-dir=/Users/meghadafoutigmail.com/Library/Application Support/Code --gpu-preferences=UAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAOAAAAAAAAAADAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAABgAAAAAAAAAGAAAAAAAAAAIAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --field-trial-handle=1718379636,r,16891888146532292940,2772779859856525348,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports,EarlyEstablishGpuChannel,EstablishGpuChannelAsync,PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,UpdateCompositorMemoryPolicyOnScreenChange --disable-features=CalculateNativeWinOcclusion,DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,151729246823716015,8490762320134334875,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=29
+root             48074   6.4  0.3 427043904  22624   ??  Ss   11:23PM   0:14.81 /usr/libexec/mobileassetd
+meghadafoutigmail.com 48352   6.0  2.5 1924069632 213120   ??  S    11:36PM   0:21.06 /Applications/Visual Studio Code.app/Contents/Frameworks/Code Helper (Renderer).app/Contents/MacOS/Code Helper (Renderer) --type=renderer --user-data-dir=/Users/meghadafoutigmail.com/Library/Application Support/Code --standard-schemes=vscode-webview,vscode-file --enable-sandbox --secure-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --cors-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --fetch-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --service-worker-schemes=vscode-webview --code-cache-schemes=vscode-webview,vscode-file --app-path=/Applications/Visual Studio Code.app/Contents/Resources/app --enable-sandbox --enable-blink-features=HighlightAPI --max-active-webgl-contexts=32 --disable-blink-features=FontMatchingCTMigration,StandardizedBrowserZoom, --lang=en-US --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=202 --time-ticks-at-unix-epoch=-1796011475015231 --launch-time-ticks=260469864824 --shared-files --field-trial-handle=1718379636,r,16891888146532292940,2772779859856525348,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports,EarlyEstablishGpuChannel,EstablishGpuChannelAsync,PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,UpdateCompositorMemoryPolicyOnScreenChange --disable-features=CalculateNativeWinOcclusion,DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,151729246823716015,8490762320134334875,4 --trace-process-track-uuid=3190709175594324992 --vscode-window-config=vscode:a590b839-e11a-4140-b18f-a65618cea5ca --seatbelt-client=101
+root                88   3.8  0.2 427034896  15264   ??  Rs   Mon09AM  19:59.03 /usr/libexec/logd
+root               126   3.1  0.1 426958240   8512   ??  Ss   Mon09AM   9:53.42 /usr/libexec/opendirectoryd
+meghadafoutigmail.com   644   1.7  0.5 1924070304  41456   ??  S    Mon09AM  10:02.31 /Applications/Visual Studio Code.app/Contents/Frameworks/Code Helper.app/Contents/MacOS/Code Helper --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --user-data-dir=/Users/meghadafoutigmail.com/Library/Application Support/Code --standard-schemes=vscode-webview,vscode-file --enable-sandbox --secure-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --cors-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --fetch-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-managed-remote-resource --service-worker-schemes=vscode-webview --code-cache-schemes=vscode-webview,vscode-file --shared-files --field-trial-handle=1718379636,r,16891888146532292940,2772779859856525348,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports,EarlyEstablishGpuChannel,EstablishGpuChannelAsync,PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,UpdateCompositorMemoryPolicyOnScreenChange --disable-features=CalculateNativeWinOcclusion,DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,151729246823716015,8490762320134334875,4 --trace-process-track-uuid=3190708994745248135
+
+=== df -h ===
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1   228Gi    19Gi   112Gi    15%    412k  1.2G    0%   /
+devfs            204Ki   204Ki     0Bi   100%     707     0  100%   /dev
+/dev/disk3s6     228Gi   6.0Gi   112Gi     6%       6  1.2G    0%   /System/Volumes/VM
+/dev/disk3s2     228Gi    14Gi   112Gi    12%     460  1.2G    0%   /System/Volumes/Preboot
+/dev/disk3s4     228Gi   1.1Gi   112Gi     1%     332  1.2G    0%   /System/Volumes/Update
+/dev/disk1s2     500Mi   6.0Mi   482Mi     2%       1  4.9M    0%   /System/Volumes/xarts
+/dev/disk1s1     500Mi   5.4Mi   482Mi     2%      47  4.9M    0%   /System/Volumes/iSCPreboot
+/dev/disk1s3     500Mi   1.4Mi   482Mi     1%      75  4.9M    0%   /System/Volumes/Hardware
+/dev/disk3s5     228Gi    73Gi   112Gi    40%    787k  1.2G    0%   /System/Volumes/Data
+map auto_home      0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
+/dev/disk3s1     228Gi    19Gi   112Gi    15%    487k  1.2G    0%   /System/Volumes/Update/mnt1
+
+=== free -h / vm_stat (macOS memory usage) ===
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                3765.
+Pages active:                             92861.
+Pages inactive:                           84189.
+Pages speculative:                         7764.
+Pages throttled:                              0.
+Pages wired down:                         89961.
+Pages purgeable:                             10.
+"Translation faults":                1178645071.
+Pages copy-on-write:                   25713495.
+Pages zero filled:                    689600070.
+Pages reactivated:                    285002495.
+Pages purged:                          43009463.
+File-backed pages:                        70543.
+Anonymous pages:                         114271.
+Pages stored in compressor:             1137826.
+Pages occupied by compressor:            210049.
+Decompressions:                       263980004.
+Compressions:                         298769366.
+Pageins:                               45025874.
+Pageouts:                                720658.
+Swapins:                                 670001.
+Swapouts:                               1163803.
