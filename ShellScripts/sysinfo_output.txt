@@ -1,0 +1,15 @@
+==========================================
+Name: Megha Dafouti | Roll No: 2601010102
+Date: Sun Dec  6 23:49:50 IST 2026
+==========================================
+CPU Model: Apple M1
+CPU Cores: 8
+Total Memory: 8 GB | Free Pages Memory: ~14 MB
+
+Top 3 Processes by CPU Usage:
+USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
+_windowserver      155   2.7  1.4 414027392 113520   ??  Ss   Mon09AM 625:53.93 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
+root               115   2.0  0.2 427023840  20288   ??  Ss   Mon09AM  15:47.05 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Support/mds
+root               289   1.9  0.5 419231040  39392   ??  Ss   Mon09AM  16:09.30 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+==========================================
+Report generated successfully.
